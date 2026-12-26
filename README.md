@@ -26,4 +26,4 @@ Vamos tirar sua próxima ideia do papel?
 
 - E-mail: [contato@tritechdevs.com.br](mailto:contato@tritechdevs.com.br)
 - Site: [tritechdevs.com.br](https://tritechdevs.com.br)
-- LinkedIn: [linkedin.com/in/tritechdevs](https://www.linkedin.com/in/tritechdevs)
+- LinkedIn: [linkedin.com/company/tritechdevs](https://www.linkedin.com/company/tritechdevs)
